@@ -1,0 +1,28 @@
+[
+    {
+        "date": "2025-10-24",
+        "category": "programming",
+        "activity": "c++",
+        "tags": ["reading", "practice", "c++"],
+        "timeSpent": "00:30:00",
+        "meta": [
+            {
+                "media": "book",
+                "title": "C++ Crash Course"
+            }
+        ]
+    },
+    {
+        "date": "2025-10-25",
+        "category": "programming",
+        "activity": "c++",
+        "tags": ["reading", "practice", "c++"],
+        "timeSpent": "00:30:00",
+        "meta": [
+            {
+                "media": "book",
+                "title": "C++ Crash Course"
+            }
+        ]
+    }
+]
